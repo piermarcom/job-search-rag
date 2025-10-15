@@ -1,0 +1,31 @@
+query_id,filter_type,filter_value
+query_001,work_modality,Remote
+query_001,seniority,Junior
+query_001,skills,Python
+query_002,seniority,Senior
+query_002,title,Software Engineer
+query_002,location,Madrid
+query_002,skills,React
+query_003,title,Data Scientist
+query_003,location,Barcelona
+query_003,work_modality,Remote
+query_004,contract_type,Full-time
+query_004,title,Frontend Developer
+query_004,location,Valencia
+query_005,title,DevOps Engineer
+query_005,skills,AWS
+query_005,skills,Docker
+query_006,title,Product Manager
+query_006,seniority,Mid-level
+query_006,work_modality,Hybrid
+query_007,title,Machine Learning Engineer
+query_007,work_modality,Remote
+query_008,contract_type,Part-time
+query_008,title,UX/UI Designer
+query_009,seniority,Senior
+query_009,title,Backend Developer
+query_009,skills,Java
+query_009,skills,Spring Boot
+query_010,title,Data Analyst
+query_010,location,Granada
+query_010,work_modality,On-site

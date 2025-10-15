@@ -1,0 +1,72 @@
+category,value
+job_titles,Software Engineer
+job_titles,Data Scientist
+job_titles,Product Manager
+job_titles,DevOps Engineer
+job_titles,Frontend Developer
+job_titles,Backend Developer
+job_titles,Full Stack Developer
+job_titles,Machine Learning Engineer
+job_titles,UX/UI Designer
+job_titles,QA Engineer
+job_titles,Data Analyst
+job_titles,Business Analyst
+job_titles,Project Manager
+job_titles,Scrum Master
+job_titles,Technical Lead
+locations,Madrid
+locations,Barcelona
+locations,Valencia
+locations,Sevilla
+locations,Bilbao
+locations,Málaga
+locations,Zaragoza
+locations,Alicante
+locations,Granada
+locations,Córdoba
+locations,Remote
+locations,Hybrid
+contract_types,Full-time
+contract_types,Part-time
+contract_types,Contract
+contract_types,Internship
+contract_types,Freelance
+contract_types,Temporary
+seniority_levels,Junior
+seniority_levels,Mid-level
+seniority_levels,Senior
+seniority_levels,Lead
+seniority_levels,Principal
+seniority_levels,Manager
+seniority_levels,Director
+work_modalities,Remote
+work_modalities,On-site
+work_modalities,Hybrid
+skills,Python
+skills,JavaScript
+skills,Java
+skills,React
+skills,Node.js
+skills,SQL
+skills,AWS
+skills,Docker
+skills,Kubernetes
+skills,Machine Learning
+skills,Data Analysis
+skills,Agile
+skills,Scrum
+skills,Git
+skills,REST APIs
+skills,GraphQL
+skills,TypeScript
+skills,Vue.js
+skills,Angular
+skills,MongoDB
+skills,PostgreSQL
+skills,Redis
+skills,Elasticsearch
+skills,TensorFlow
+skills,PyTorch
+skills,Pandas
+skills,NumPy
+skills,Scikit-learn

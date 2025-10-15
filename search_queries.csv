@@ -1,0 +1,11 @@
+id,query,expected_filters
+query_001,I'm looking for a remote junior dev job with Python,"{'work_modality': 'Remote', 'seniority': 'Junior', 'skills': ['Python']}"
+query_002,Senior software engineer position in Madrid with React experience,"{'seniority': 'Senior', 'title': 'Software Engineer', 'location': 'Madrid', 'skills': ['React']}"
+query_003,"Data scientist job in Barcelona, preferably remote","{'title': 'Data Scientist', 'location': 'Barcelona', 'work_modality': 'Remote'}"
+query_004,Full-time frontend developer Valencia,"{'contract_type': 'Full-time', 'title': 'Frontend Developer', 'location': 'Valencia'}"
+query_005,DevOps engineer with AWS and Docker experience,"{'title': 'DevOps Engineer', 'skills': ['AWS', 'Docker']}"
+query_006,"Product manager job, mid-level, hybrid work","{'title': 'Product Manager', 'seniority': 'Mid-level', 'work_modality': 'Hybrid'}"
+query_007,Machine learning engineer remote position,"{'title': 'Machine Learning Engineer', 'work_modality': 'Remote'}"
+query_008,Part-time UX designer job,"{'contract_type': 'Part-time', 'title': 'UX/UI Designer'}"
+query_009,Senior backend developer with Java and Spring experience,"{'seniority': 'Senior', 'title': 'Backend Developer', 'skills': ['Java', 'Spring Boot']}"
+query_010,"Data analyst position in Granada, on-site","{'title': 'Data Analyst', 'location': 'Granada', 'work_modality': 'On-site'}"

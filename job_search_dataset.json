@@ -1,0 +1,379 @@
+{
+  "taxonomy": {
+    "job_titles": [
+      "Software Engineer",
+      "Data Scientist",
+      "Product Manager",
+      "DevOps Engineer",
+      "Frontend Developer",
+      "Backend Developer",
+      "Full Stack Developer",
+      "Machine Learning Engineer",
+      "UX/UI Designer",
+      "QA Engineer",
+      "Data Analyst",
+      "Business Analyst",
+      "Project Manager",
+      "Scrum Master",
+      "Technical Lead"
+    ],
+    "locations": [
+      "Madrid",
+      "Barcelona",
+      "Valencia",
+      "Sevilla",
+      "Bilbao",
+      "Málaga",
+      "Zaragoza",
+      "Alicante",
+      "Granada",
+      "Córdoba",
+      "Remote",
+      "Hybrid"
+    ],
+    "contract_types": [
+      "Full-time",
+      "Part-time",
+      "Contract",
+      "Internship",
+      "Freelance",
+      "Temporary"
+    ],
+    "seniority_levels": [
+      "Junior",
+      "Mid-level",
+      "Senior",
+      "Lead",
+      "Principal",
+      "Manager",
+      "Director"
+    ],
+    "work_modalities": [
+      "Remote",
+      "On-site",
+      "Hybrid"
+    ],
+    "skills": [
+      "Python",
+      "JavaScript",
+      "Java",
+      "React",
+      "Node.js",
+      "SQL",
+      "AWS",
+      "Docker",
+      "Kubernetes",
+      "Machine Learning",
+      "Data Analysis",
+      "Agile",
+      "Scrum",
+      "Git",
+      "REST APIs",
+      "GraphQL",
+      "TypeScript",
+      "Vue.js",
+      "Angular",
+      "MongoDB",
+      "PostgreSQL",
+      "Redis",
+      "Elasticsearch",
+      "TensorFlow",
+      "PyTorch",
+      "Pandas",
+      "NumPy",
+      "Scikit-learn"
+    ]
+  },
+  "job_ads": [
+    {
+      "id": "job_001",
+      "title": "Senior Software Engineer",
+      "company": "TechCorp Spain",
+      "location": "Madrid",
+      "contract_type": "Full-time",
+      "seniority": "Senior",
+      "work_modality": "Hybrid",
+      "salary_range": "45,000 - 65,000 €",
+      "skills": [
+        "Python",
+        "React",
+        "AWS",
+        "Docker",
+        "SQL"
+      ],
+      "description": "We are looking for a Senior Software Engineer to join our growing team in Madrid. You will be responsible for developing scalable web applications using Python and React. Experience with cloud platforms like AWS and containerization with Docker is required. You'll work in a hybrid environment with 3 days in office and 2 days remote.",
+      "requirements": "5+ years of experience in software development, strong knowledge of Python and JavaScript frameworks, experience with cloud platforms and microservices architecture."
+    },
+    {
+      "id": "job_002",
+      "title": "Data Scientist",
+      "company": "DataFlow Analytics",
+      "location": "Barcelona",
+      "contract_type": "Full-time",
+      "seniority": "Mid-level",
+      "work_modality": "Remote",
+      "salary_range": "40,000 - 55,000 €",
+      "skills": [
+        "Python",
+        "Machine Learning",
+        "SQL",
+        "Pandas",
+        "Scikit-learn"
+      ],
+      "description": "Join our remote data science team! We're seeking a Data Scientist to analyze large datasets and build predictive models. You'll work with Python, pandas, and scikit-learn to extract insights from complex data. This is a fully remote position with flexible hours.",
+      "requirements": "3+ years in data science, strong Python skills, experience with machine learning algorithms and statistical analysis."
+    },
+    {
+      "id": "job_003",
+      "title": "Frontend Developer",
+      "company": "WebSolutions",
+      "location": "Valencia",
+      "contract_type": "Full-time",
+      "seniority": "Junior",
+      "work_modality": "On-site",
+      "salary_range": "25,000 - 35,000 €",
+      "skills": [
+        "JavaScript",
+        "React",
+        "TypeScript",
+        "CSS",
+        "Git"
+      ],
+      "description": "Exciting opportunity for a Junior Frontend Developer in Valencia! You'll work on modern web applications using React and TypeScript. Perfect role for someone starting their career in web development. On-site position with great team environment.",
+      "requirements": "1+ years of frontend development, knowledge of React, JavaScript, and modern web technologies."
+    },
+    {
+      "id": "job_004",
+      "title": "DevOps Engineer",
+      "company": "CloudTech",
+      "location": "Bilbao",
+      "contract_type": "Full-time",
+      "seniority": "Senior",
+      "work_modality": "Hybrid",
+      "salary_range": "50,000 - 70,000 €",
+      "skills": [
+        "AWS",
+        "Docker",
+        "Kubernetes",
+        "Python",
+        "Linux"
+      ],
+      "description": "Senior DevOps Engineer needed in Bilbao to manage our cloud infrastructure. You'll work with AWS, Docker, and Kubernetes to ensure our applications run smoothly. Hybrid work model with 2 days remote per week.",
+      "requirements": "5+ years in DevOps, strong AWS knowledge, experience with containerization and orchestration tools."
+    },
+    {
+      "id": "job_005",
+      "title": "Product Manager",
+      "company": "InnovateLab",
+      "location": "Sevilla",
+      "contract_type": "Full-time",
+      "seniority": "Mid-level",
+      "work_modality": "On-site",
+      "salary_range": "35,000 - 50,000 €",
+      "skills": [
+        "Agile",
+        "Scrum",
+        "Product Strategy",
+        "Data Analysis",
+        "User Research"
+      ],
+      "description": "Product Manager role in Sevilla focusing on digital product development. You'll lead cross-functional teams using Agile methodologies and drive product strategy based on user research and data analysis.",
+      "requirements": "3+ years in product management, experience with Agile/Scrum, strong analytical and communication skills."
+    },
+    {
+      "id": "job_006",
+      "title": "Machine Learning Engineer",
+      "company": "AITech Solutions",
+      "location": "Málaga",
+      "contract_type": "Full-time",
+      "seniority": "Senior",
+      "work_modality": "Remote",
+      "salary_range": "55,000 - 75,000 €",
+      "skills": [
+        "Python",
+        "Machine Learning",
+        "TensorFlow",
+        "PyTorch",
+        "AWS"
+      ],
+      "description": "Remote Senior ML Engineer position in Málaga. You'll develop and deploy machine learning models using TensorFlow and PyTorch. Work on cutting-edge AI projects with a fully remote team.",
+      "requirements": "5+ years in ML engineering, expertise in deep learning frameworks, experience with model deployment and MLOps."
+    },
+    {
+      "id": "job_007",
+      "title": "Full Stack Developer",
+      "company": "DigitalCraft",
+      "location": "Zaragoza",
+      "contract_type": "Contract",
+      "seniority": "Mid-level",
+      "work_modality": "Hybrid",
+      "salary_range": "35,000 - 50,000 €",
+      "skills": [
+        "JavaScript",
+        "Node.js",
+        "React",
+        "MongoDB",
+        "AWS"
+      ],
+      "description": "Contract Full Stack Developer in Zaragoza. Build end-to-end web applications using Node.js, React, and MongoDB. 6-month contract with possibility of extension. Hybrid work arrangement.",
+      "requirements": "3+ years full stack development, proficiency in JavaScript ecosystem, experience with NoSQL databases."
+    },
+    {
+      "id": "job_008",
+      "title": "UX/UI Designer",
+      "company": "DesignStudio",
+      "location": "Alicante",
+      "contract_type": "Part-time",
+      "seniority": "Junior",
+      "work_modality": "Remote",
+      "salary_range": "20,000 - 30,000 €",
+      "skills": [
+        "Figma",
+        "Adobe Creative Suite",
+        "User Research",
+        "Prototyping",
+        "Design Systems"
+      ],
+      "description": "Part-time remote UX/UI Designer for our design studio in Alicante. Create beautiful user interfaces and conduct user research. Perfect for someone building their design portfolio.",
+      "requirements": "1+ years in UX/UI design, proficiency in design tools, understanding of user-centered design principles."
+    },
+    {
+      "id": "job_009",
+      "title": "Data Analyst",
+      "company": "AnalyticsPro",
+      "location": "Granada",
+      "contract_type": "Full-time",
+      "seniority": "Junior",
+      "work_modality": "On-site",
+      "salary_range": "25,000 - 35,000 €",
+      "skills": [
+        "SQL",
+        "Python",
+        "Pandas",
+        "Data Analysis",
+        "Excel"
+      ],
+      "description": "Junior Data Analyst position in Granada. Analyze business data using SQL and Python. Create reports and dashboards to support decision-making. Great learning opportunity in a supportive environment.",
+      "requirements": "1+ years in data analysis, strong SQL skills, basic Python knowledge, attention to detail."
+    },
+    {
+      "id": "job_010",
+      "title": "Backend Developer",
+      "company": "API Solutions",
+      "location": "Córdoba",
+      "contract_type": "Full-time",
+      "seniority": "Senior",
+      "work_modality": "Remote",
+      "salary_range": "45,000 - 65,000 €",
+      "skills": [
+        "Java",
+        "Spring Boot",
+        "PostgreSQL",
+        "REST APIs",
+        "Docker"
+      ],
+      "description": "Senior Backend Developer for API Solutions in Córdoba. Build robust REST APIs using Java and Spring Boot. Work with PostgreSQL and Docker in a fully remote environment.",
+      "requirements": "5+ years backend development, strong Java skills, experience with Spring framework and database design."
+    }
+  ],
+  "search_queries": [
+    {
+      "id": "query_001",
+      "query": "I'm looking for a remote junior dev job with Python",
+      "expected_filters": {
+        "work_modality": "Remote",
+        "seniority": "Junior",
+        "skills": [
+          "Python"
+        ]
+      }
+    },
+    {
+      "id": "query_002",
+      "query": "Senior software engineer position in Madrid with React experience",
+      "expected_filters": {
+        "seniority": "Senior",
+        "title": "Software Engineer",
+        "location": "Madrid",
+        "skills": [
+          "React"
+        ]
+      }
+    },
+    {
+      "id": "query_003",
+      "query": "Data scientist job in Barcelona, preferably remote",
+      "expected_filters": {
+        "title": "Data Scientist",
+        "location": "Barcelona",
+        "work_modality": "Remote"
+      }
+    },
+    {
+      "id": "query_004",
+      "query": "Full-time frontend developer Valencia",
+      "expected_filters": {
+        "contract_type": "Full-time",
+        "title": "Frontend Developer",
+        "location": "Valencia"
+      }
+    },
+    {
+      "id": "query_005",
+      "query": "DevOps engineer with AWS and Docker experience",
+      "expected_filters": {
+        "title": "DevOps Engineer",
+        "skills": [
+          "AWS",
+          "Docker"
+        ]
+      }
+    },
+    {
+      "id": "query_006",
+      "query": "Product manager job, mid-level, hybrid work",
+      "expected_filters": {
+        "title": "Product Manager",
+        "seniority": "Mid-level",
+        "work_modality": "Hybrid"
+      }
+    },
+    {
+      "id": "query_007",
+      "query": "Machine learning engineer remote position",
+      "expected_filters": {
+        "title": "Machine Learning Engineer",
+        "work_modality": "Remote"
+      }
+    },
+    {
+      "id": "query_008",
+      "query": "Part-time UX designer job",
+      "expected_filters": {
+        "contract_type": "Part-time",
+        "title": "UX/UI Designer"
+      }
+    },
+    {
+      "id": "query_009",
+      "query": "Senior backend developer with Java and Spring experience",
+      "expected_filters": {
+        "seniority": "Senior",
+        "title": "Backend Developer",
+        "skills": [
+          "Java",
+          "Spring Boot"
+        ]
+      }
+    },
+    {
+      "id": "query_010",
+      "query": "Data analyst position in Granada, on-site",
+      "expected_filters": {
+        "title": "Data Analyst",
+        "location": "Granada",
+        "work_modality": "On-site"
+      }
+    }
+  ]
+}
